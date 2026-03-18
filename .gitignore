@@ -1,0 +1,17 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Local environment files
+.env
+
+# Local database and runtime artifacts
+*.db
+
+# Logs
+*.log
